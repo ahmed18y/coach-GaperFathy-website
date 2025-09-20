@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طرق الدفع - GFORCE</title>
+    <link rel="stylesheet" href="substylevip.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loader-containerr" id="loader-containerr">
+      <div style="text-align: center">
+        <div class="loaderr"></div>
+        <div class="loading-textt">جاري التحميل...</div>
+      </div>
+    </div>
+    <h1 class="pay">طرق الدفع</h1>
+    
+    <div class="loader-container" id="loader-container">
+        <span class="loader"></span>
+        <div class="loading-text">في انتظارك ..</div>
+    </div>
+
+  <div class="payment-methods">
+    <div class="payment-card tabs-card">
+        <div class="card-header">
+            <h3>
+    طرق الدفع - 
+    <color>1200L.E</color>
+</h3>
+<style>
+color {
+    color: #FFD700; /* دهبي */
+    font-weight: bold;
+}
+</style>
+            <div class="payment-tabs">
+<span class="tab-btn active" onclick="switchTab('instapay')" style="color: rgb(126, 61, 183);">InstaPay</span>
+                <span class="tab-btn vodafone-text" onclick="switchTab('vodafone')">Vodafone Cash</span>
+            </div>
+        </div>
+        <div class="card-content">
+            <!-- InstaPay Tab -->
+            <div class="tab-content active" id="instapay-tab">
+                <div class="payment-info">
+                    <img src="InstaPay_Logo.png" alt="InstaPay" class="payment-logo">
+                    <div class="phone-number" onclick="copyToClipboard('01008756503')">
+                        <span class="number">01008756503</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vodafone Cash Tab -->
+            <div class="tab-content" id="vodafone-tab">
+                <div class="payment-info">
+                    <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 311.81 311.81" class="payment-logo vodafone-logo" data-src="/icons/group/logo-vodafone.svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                        <g id="_Group_" data-name="&lt;Group&gt;">
+                            <circle id="_Path_" data-name="&lt;Path&gt;" fill="#e60000" stroke="none" cx="155.91" cy="155.91" r="155.91"></circle>
+                            <path stroke="none" id="_Path_2-1" data-name="&lt;Path&gt;" fill="#fff" d="M157.13,242.31c-42.57.14-86.87-36.19-87.06-94.54C69.95,109.18,90.76,72,117.37,50c26-21.49,61.51-35.28,93.76-35.39,4.15,0,8.49.33,11.15,1.23-28.2,5.85-50.64,32.09-50.54,61.86a16.16,16.16,0,0,0,.19,2.52c47.18,11.49,68.6,40,68.73,79.35S209.69,242.13,157.13,242.31Z"></path>
+                        </g>
+                    </svg>
+                    <div class="phone-number" onclick="copyToClipboard('01008756503')">
+                        <span class="number">01008756503</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- WhatsApp Section -->
+       <div class="payment-card whatsapp-card">
+    <div class="card-header">
+        <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="#25D366">
+            <path d="M.057 24l1.687-6.163A11.867 11.867 0 0 1 0 11.986C0 5.367 5.373 0 12 0s12 5.367 12 11.986C24 18.615 18.627 24 12 24a11.9 11.9 0 0 1-6.128-1.688L.057 24zM6.6 20.013c1.735 1.03 3.276 1.669 5.4 1.669 5.448 0 9.887-4.428 9.887-9.877 0-5.44-4.439-9.877-9.887-9.877-5.45 0-9.887 4.437-9.887 9.877 0 2.225.779 4.292 2.084 5.944l-.987 3.6 3.39-.736zm11.243-5.51c-.068-.113-.25-.182-.523-.318-.272-.136-1.61-.792-1.861-.883-.25-.091-.432-.136-.614.136-.182.273-.705.883-.864 1.065-.159.182-.318.205-.59.068-.272-.136-1.147-.423-2.186-1.347-.807-.72-1.352-1.61-1.51-1.882-.159-.272-.017-.419.12-.555.124-.123.272-.318.409-.477.136-.159.182-.272.272-.455.091-.182.045-.341-.022-.477-.068-.136-.614-1.478-.841-2.022-.222-.533-.448-.461-.614-.469l-.523-.009c-.182 0-.477.068-.727.341-.25.273-.955.933-.955 2.274s.977 2.638 1.114 2.82c.136.182 1.923 2.936 4.66 4.115.651.28 1.159.447 1.556.572.654.208 1.25.179 1.72.108.525-.079 1.61-.658 1.839-1.293.227-.636.227-1.182.159-1.294z"/>
+        </svg>
+        <h3 class="h312">WhatsApp</h3>
+    </div>
+    <div class="card-content">
+        <p class="instruction-text">خد اسكرين بالتحويل و ابعتها هنا و يلا بينا نبدء الرحلة</p>
+        <div class="arrow-down">↓</div>
+        <a href="https://wa.me/201008756503" target="_blank" class="whatsapp-button">
+            <span class="button-text">افتح واتساب</span>
+            <span class="button-number">01008756503</span>
+        </a>
+    </div>
+</div>
+    </div>
+
+    <script src="subfun.js"></script>
+</body>
+</html>
